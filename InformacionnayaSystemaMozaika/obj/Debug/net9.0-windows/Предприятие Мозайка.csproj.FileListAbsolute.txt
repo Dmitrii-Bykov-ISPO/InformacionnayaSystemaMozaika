@@ -1,0 +1,9 @@
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\Предприятие Мозайка.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\Предприятие_Мозайка.Form1.resources
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\КП_ТРиЗБД.LoginForm.resources
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\Предприятие Мозайка.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\Предприятие Мозайка.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\Предприятие Мозайка.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\Предприятие Мозайка.AssemblyInfo.cs
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\Предприятие Мозайка.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Практика\Предприятие Мозайка\obj\Debug\net9.0-windows\Предприятие_Мозайка.LoginForm.resources

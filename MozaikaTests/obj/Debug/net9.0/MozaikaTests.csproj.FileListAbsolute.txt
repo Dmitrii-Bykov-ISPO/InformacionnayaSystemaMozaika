@@ -1,0 +1,9 @@
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\MozaikaTests.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\MozaikaTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\MozaikaTests.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\MozaikaTests.AssemblyInfo.cs
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\MozaikaTests.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\MozaikaTests.gentestingplatformentrypointinputcache.cache
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\MozaikaTests.genautoregisteredextensionsinputcache.cache
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\AutoRegisteredExtensions.cs
+C:\Users\User\Desktop\Практика\MozaikaTests\obj\Debug\net9.0\TestPlatformEntryPoint.cs

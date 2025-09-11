@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Предприятие Мозайка", "Предприятие Мозайка.csproj", "{3ADE210F-0414-4252-8701-2E132972D08C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MozaikaTests", "..\MozaikaTests\MozaikaTests.csproj", "{BF9E76C7-B18E-452D-B085-AB690FE7F399}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3ADE210F-0414-4252-8701-2E132972D08C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3ADE210F-0414-4252-8701-2E132972D08C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3ADE210F-0414-4252-8701-2E132972D08C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3ADE210F-0414-4252-8701-2E132972D08C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF9E76C7-B18E-452D-B085-AB690FE7F399}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF9E76C7-B18E-452D-B085-AB690FE7F399}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF9E76C7-B18E-452D-B085-AB690FE7F399}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF9E76C7-B18E-452D-B085-AB690FE7F399}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5B7BD114-3D2D-497F-8105-C4D436E1C12F}
+	EndGlobalSection
+EndGlobal
